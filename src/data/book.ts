@@ -14,9 +14,9 @@ export const book = {
   },
   // Used for the short introductions on Home and in the hero (first paragraph of the blurb, verbatim).
   intro:
-    'At five years old, Grace believed she lived in the happiest family in the world… clueless that a single afternoon, a forgotten yoga mat, and one classmate’s obsession would quietly end her innocence.',
+    'At fifteen years old, Grace believed she lived in the happiest family in the world… clueless that a single afternoon, a forgotten yoga mat, and one classmate’s obsession would quietly end her innocence.',
   description: [
-    'At five years old, Grace believed she lived in the happiest family in the world… clueless that a single afternoon, a forgotten yoga mat, and one classmate’s obsession would quietly end her innocence. Her innocence was misused in ways she was too young to understand, leaving behind wounds that would follow her long after the whispers died down.',
+    'At fifteen years old, Grace believed she lived in the happiest family in the world… clueless that a single afternoon, a forgotten yoga mat, and one classmate’s obsession would quietly end her innocence. Her innocence was misused in ways she was too young to understand, leaving behind wounds that would follow her long after the whispers died down.',
     'By the time she reaches adulthood, Grace has learned to survive in silence. She has loved someone whose selflessness cost him everything. She has left behind a home that promised safety and gave her fear instead. And just when she finally finds her footing, in a new city, a new career, a new version of herself, the past she thought she had outrun walks back into her life wearing a name tag and a smile.',
     'Beyond the Rumors follows Grace across cities, careers, and heartbreaks as she learns that healing rarely looks like the straight line we hope for. It is messier, slower, and demands far more bravery than we expect. It asks what happens when the people meant to protect us cannot, what it costs to finally say enough, and whether trust, once broken, can ever be rebuilt on our own terms.',
     'Told with unflinching honesty and quiet hope, this is a story about the wounds we carry without anyone noticing, and the strength it takes to become someone new without forgetting who we used to be.',
