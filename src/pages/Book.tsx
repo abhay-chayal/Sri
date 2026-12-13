@@ -45,6 +45,10 @@ export function Book() {
             <p className="mt-6 text-sm text-ink-soft">
               Beyond the Rumors is a work of fiction. The story and its characters are imagined.
             </p>
+            <p className="mt-4 text-sm text-ink-soft">
+              Featured on <a href="https://bookstagramclub.shop/journal" className="text-copper underline underline-offset-4">Bookstagram Club</a>:{' '}
+              <a href="https://bookstagramclub.shop/journal/introducing-beyond-the-rumors" className="text-copper underline underline-offset-4">read the feature</a>.
+            </p>
           </Reveal>
         </PageContainer>
       </section>

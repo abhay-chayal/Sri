@@ -28,6 +28,7 @@ export function SiteFooter() {
       </PageContainer>
       <div className="border-t border-ivory/15 py-5 text-center text-sm text-ivory/60">
         © {site.year} {site.name}. All rights reserved.
+        <p className="mt-1">Website by <a href="https://bookstagramclub.shop" className="underline underline-offset-4 hover:text-copper-light">Bookstagram Club</a></p>
       </div>
     </footer>
   )
