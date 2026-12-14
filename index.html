@@ -12,7 +12,25 @@
     <title>Sri Lekha Vempati — Author</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Static copy of SiteFooter.tsx so crawlers see it without running JavaScript. React replaces it on load. Keep the wording in step. -->
+      <footer class="mt-[100vh] bg-dusk-deep px-5 py-14 text-ivory/85">
+        <p class="font-serif text-2xl text-ivory">Sri Lekha Vempati</p>
+        <p class="mt-2 text-sm">Author of <em>Beyond the Rumors</em>, a work of fiction.</p>
+        <nav aria-label="Footer">
+          <ul class="mt-4 space-y-2">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About the Author</a></li>
+            <li><a href="/book">The Book</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </nav>
+        <p class="mt-4"><a href="https://www.instagram.com/sri_vempati1">Instagram @Sri_Vempati1</a></p>
+        <p class="mt-3"><a href="/book">Beyond the Rumors: The Journey from Innocence to Wisdom</a></p>
+        <p class="mt-6 text-sm">© 2026 Sri Lekha Vempati. All rights reserved.</p>
+        <p class="mt-1 text-sm">Website by <a href="https://bookstagramclub.shop" class="underline underline-offset-4">Bookstagram Club</a></p>
+      </footer>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
