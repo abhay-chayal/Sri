@@ -47,7 +47,7 @@ export function Book() {
             </p>
             <p className="mt-4 text-sm text-ink-soft">
               Featured on <a href="https://bookstagramclub.shop/journal" className="text-copper underline underline-offset-4">Bookstagram Club</a>:{' '}
-              <a href="https://bookstagramclub.shop/journal/introducing-beyond-the-rumors" className="text-copper underline underline-offset-4">read the feature</a>.
+              <a href="https://bookstagramclub.shop/journal/beyond-the-rumors-sri-lekha-vempati" className="text-copper underline underline-offset-4">read the feature</a>.
             </p>
           </Reveal>
         </PageContainer>

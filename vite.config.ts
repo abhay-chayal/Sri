@@ -24,7 +24,7 @@ function staticBookPage(): Plugin {
         <div class="prose-page mt-8 text-lg">${book.description.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
         <p class="mt-8 font-serif text-2xl italic">${esc(book.closing)}</p>
         <p class="mt-6 text-sm text-ink-soft">Beyond the Rumors is a work of fiction. The story and its characters are imagined.</p>
-        <p class="mt-4 text-sm text-ink-soft">Featured on ${link('https://bookstagramclub.shop/journal', 'Bookstagram Club')}: ${link('https://bookstagramclub.shop/journal/introducing-beyond-the-rumors', 'read the feature')}.</p>
+        <p class="mt-4 text-sm text-ink-soft">Featured on ${link('https://bookstagramclub.shop/journal', 'Bookstagram Club')}: ${link('https://bookstagramclub.shop/journal/beyond-the-rumors-sri-lekha-vempati', 'read the feature')}.</p>
         <h2 class="mt-12">Where to find it</h2>
         <ul class="mt-4 space-y-2">${retailers.map((r) => `<li>${link(r.href, r.name)}</li>`).join('')}</ul>
       </main>`
