@@ -2,7 +2,7 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/((?!assets/|images/|.*\\..*).*)", "destination": "/index.html" }],
+  "rewrites": [{ "source": "/book", "destination": "/book.html" }, { "source": "/((?!assets/|images/|.*\\..*).*)", "destination": "/index.html" }],
   "headers": [
     {
       "source": "/images/(.*)",
